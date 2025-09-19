@@ -1,8 +1,58 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🍔 Food Delivery Website - Frontend
 
-Currently, two official plugins are available:
+This is the frontend of a Food Delivery Website, built using modern web technologies. It provides users with an interactive interface to browse food items, add them to the cart, and place orders seamlessly.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Features
+
+📱 Responsive Design – Works on all screen sizes (mobile, tablet, desktop).
+
+🛒 Food Menu – Displays a list of available food items with details.
+
+🛍️ Cart System – Users can add, remove, and update items in the cart.
+
+🔐 User Authentication (optional) – Login / Signup functionality.
+
+⚡ Fast Performance – Built with React + Vite for optimized speed.
+
+🛠️ Tech Stack
+
+Frontend: React.js / Vite
+
+Styling: CSS
+
+Deployment: Vercel
+
+Version Control: Git & GitHub
+
+📂 Project Setup
+
+Clone the repository:
+
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+cd YOUR_REPO_NAME
+
+
+Install dependencies:
+
+npm install
+
+
+Run locally:
+
+npm run dev
+
+
+Build for production:
+
+npm run build
+
+🌍 Live Demo
+
+Click here to view the deployed site
+
+🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+
