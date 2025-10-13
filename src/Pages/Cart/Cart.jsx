@@ -6,16 +6,20 @@ export const Cart = () => {
   const { cartItems, food_list, removeFromCart,getTotalCartAmount } = useContext(StoreContext);
 
   const navigate = useNavigate();
+   const titles = ['Items','Title','Price','Quantity','Total','Remove']
   return (
     <div className='cart' >
       <div className="cart-items">
         <div className="cart-items-title">
-          <p>Items</p>
+          {titles.map((value)=>{
+            return (<p>{value}</p>)
+          })}
+          {/* <p>Items</p>
           <p>Title</p>
           <p>Price</p>
           <p>Quantity</p>
           <p>Total</p>
-          <p>Remove</p>
+          <p>Remove</p> */}
         </div>
         <br />
         <hr />
@@ -33,7 +37,7 @@ export const Cart = () => {
                   <p onClick={()=>removeFromCart(item._id)}className='cross'>x</p>
                 </div>
               
-                )
+               )
         }  
          })}
 
